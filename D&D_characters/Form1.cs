@@ -15,6 +15,13 @@ namespace D_D_characters
         public Form1()
         {
             InitializeComponent();
+            List<Character> list = new List<Character>();
+            
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

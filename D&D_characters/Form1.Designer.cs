@@ -44,7 +44,7 @@
             this.NewChar.Name = "NewChar";
             this.NewChar.Size = new System.Drawing.Size(216, 50);
             this.NewChar.TabIndex = 0;
-            this.NewChar.Text = "New one";
+            this.NewChar.Text = "Новый";
             this.NewChar.UseVisualStyleBackColor = true;
             // 
             // DelChar
@@ -54,7 +54,7 @@
             this.DelChar.Name = "DelChar";
             this.DelChar.Size = new System.Drawing.Size(216, 50);
             this.DelChar.TabIndex = 1;
-            this.DelChar.Text = "Delete";
+            this.DelChar.Text = "Удалить";
             this.DelChar.UseVisualStyleBackColor = true;
             // 
             // SelChar
@@ -64,7 +64,7 @@
             this.SelChar.Name = "SelChar";
             this.SelChar.Size = new System.Drawing.Size(216, 50);
             this.SelChar.TabIndex = 2;
-            this.SelChar.Text = "Select";
+            this.SelChar.Text = "Выбрать";
             this.SelChar.UseVisualStyleBackColor = true;
             // 
             // CharBox
@@ -80,11 +80,11 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 30F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.Location = new System.Drawing.Point(215, 22);
+            this.label1.Location = new System.Drawing.Point(232, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(465, 58);
+            this.label1.Size = new System.Drawing.Size(448, 58);
             this.label1.TabIndex = 4;
-            this.label1.Text = "Character Selection";
+            this.label1.Text = "Выбор персонажа";
             // 
             // Form1
             // 
@@ -98,6 +98,7 @@
             this.Controls.Add(this.NewChar);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.performanceCounter1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
